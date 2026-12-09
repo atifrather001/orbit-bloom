@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101321">
+<title>Orbit Bloom</title>
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><span class="logo" aria-hidden="true">✦</span><div><h1>Orbit Bloom</h1><p>MARBLE ARCADE</p></div></div>
+  <div class="actions"><button id="sound" aria-pressed="true">Sound on</button><button id="pause" disabled>Pause</button></div>
+</header>
+<section class="stats" aria-label="Game statistics">
+  <div><span>Sector</span><strong id="sector">01 / 05</strong></div>
+  <div><span>Score</span><strong id="score">0</strong></div>
+  <div><span>Best</span><strong id="best">0</strong></div>
+  <div class="progress"><span>Cleared <b id="percent">0%</b></span><progress id="progress" max="100" value="0" aria-label="Marbles cleared"></progress></div>
+</section>
+<section class="board" aria-label="Game board">
+  <canvas id="field" width="900" height="600" aria-label="Marble track and launcher"></canvas>
+  <div id="overlay">
+    <div class="card">
+      <div class="crest" aria-hidden="true">✧</div>
+      <h2 id="title">Hold the orbit.</h2>
+      <p id="message">Match three or more marbles of the same color before the chain reaches the rift.</p>
+      <button id="play">Start game <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+</section>
+<div class="controls"><span><kbd>Click / Tap</kbd> Aim &amp; fire</span><span><kbd>Space</kbd> Swap colors</span><span><kbd>←</kbd> <kbd>→</kbd> Aim</span><span><kbd>Enter</kbd> Fire</span><span><kbd>Esc</kbd> Pause</span></div>
+<div class="touch"><button id="swap" disabled>Swap colors</button></div>
+</main>
+</body>
+</html>
